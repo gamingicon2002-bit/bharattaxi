@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 213 57% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 213 57% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 57% 15%;
+
+    /* Logo red */
+    --primary: 3 66% 49%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 3 66% 42%;
+
+    /* Deep navy */
+    --secondary: 213 57% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Sky */
+    --muted: 205 65% 96%;
+    --muted-foreground: 213 16% 38%;
+
+    /* Saffron */
+    --accent: 37 92% 55%;
+    --accent-foreground: 213 57% 15%;
+
+    --destructive: 0 75% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 28% 88%;
+    --input: 210 22% 80%;
+    --ring: 3 66% 49%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Plus Jakarta Sans Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; }
+  :focus-visible { outline: 3px solid hsl(var(--accent)); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .prose-copy p + p { margin-top: 1rem; }
+  .prose-copy { max-width: 68ch; }
+  /* Photo with a colour fallback while loading or if it fails */
+  .photo { background: linear-gradient(135deg, #2b5876, #4e4376); }
+  .photo-shade::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10, 24, 40, .85) 0%, rgba(10, 24, 40, .25) 45%, rgba(10, 24, 40, 0) 70%);
+  }
+}
+
+@layer utilities {
+  #services, #why-choose-us, #reviews, #about, #contact {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+}
