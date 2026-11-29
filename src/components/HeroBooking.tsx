@@ -141,7 +141,7 @@ Kindly confirm availability and final pricing.`;
               Your Himalayan holiday starts in Chandigarh
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/90 sm:text-xl">
-              Taxis, Innova Crystas, Tempo Travellers and Force Urbanias to Manali, Shimla, Dharamshala, Spiti and Ladakh —
+              Taxis, Innova Crystas, Tempo Travellers and Force Urbanias to Shimla, Manali, Dharamshala, Dalhousie, Kinnaur, Spiti and Leh-Ladakh —
               with drivers who know every bend of the hills.
             </p>
             <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-white/90">
